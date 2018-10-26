@@ -1,5 +1,8 @@
 # User Guide
-**Rules：**
+**Deepwork Rules：**
+
+***
+
 文件属性
 * Hb ~ Handbook 操作手册，通常为某一项任务的执行清单
 * Log ~ 沟通纪要、更新记录等日志
@@ -12,6 +15,7 @@
 * Tep ~ Template 模板
 
 
+***
 
 Times
 * w ~ week 周
